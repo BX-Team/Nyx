@@ -40,12 +40,12 @@ dirs = "7"
 emojis = "0.9"
 env_logger = "0.11"
 futures-util = "0.3"
-global-hotkey = "0.9"
-gpui = { package = "gpui-kit", version = "0.8.1", default-features = false }
+global-hotkey = "0.11"
+gpui = { package = "gpui-kit", version = "0.12.0", default-features = false }
 log = "0.4"
 md-5 = "0.11"
 mihomo-rs = "2.2"
-moonglass = "0.1"
+moonglass = "0.5"
 nyx-service = { path = "crates/nyx-service" }
 nyx-sysproxy = { path = "crates/nyx-sysproxy" }
 once_cell = "1"
@@ -73,7 +73,7 @@ url = "2"
 image = "0.25"
 raw-window-handle = "0.6"
 winreg = "0.56"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Security_Authorization",
@@ -85,7 +85,7 @@ windows = { version = "0.62", features = [
 ] }
 
 [target.'cfg(not(target_os = "linux"))'.dependencies]
-tray-icon = "0.26"
+tray-icon = "0.28"
 
 [target.'cfg(not(windows))'.dependencies]
 libc = "0.2"
