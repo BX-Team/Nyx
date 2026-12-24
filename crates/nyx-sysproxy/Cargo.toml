@@ -18,7 +18,7 @@ dirs = "7"
 
 [target.'cfg(windows)'.dependencies]
 winreg = { version = "0.56", features = ["transactions"] }
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Networking_WinInet",
     "Win32_NetworkManagement_Rras",
